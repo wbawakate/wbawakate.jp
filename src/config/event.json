@@ -72,24 +72,6 @@
       "image": "8.jpg",
       "link": "8/"
     },
-    "hackathon-1-ideathon": {
-      "id": "hackathon-1-ideathon",
-      "index": 9,
-      "type": "ハッカソン",
-      "name": "第1回WBAIハッカソン アイデアソン",
-      "date": "2015-09-18T15:00:00.000Z",
-      "image": "hackathon-1-ideathon.jpg",
-      "link": "hackathon-1-ideathon/"
-    },
-    "hackathon-1": {
-      "id": "hackathon-1",
-      "index": 10,
-      "type": "ハッカソン",
-      "name": "第1回WBAIハッカソン",
-      "date": "2015-09-18T15:00:00.000Z",
-      "image": "hackathon-1.jpg",
-      "link": "hackathon-1/"
-    },
     "9": {
       "id": "9",
       "index": 11,
@@ -117,33 +99,6 @@
       "image": "11.jpg",
       "link": "11/"
     },
-    "hackathon-1-report": {
-      "id": "hackathon-1-report",
-      "index": 14,
-      "type": "ハッカソン",
-      "name": "第1回WBAIハッカソン活動報告",
-      "date": "2015-12-09T15:00:00.000Z",
-      "image": "hackathon-1-report.jpg",
-      "link": "hackathon-1-report/"
-    },
-    "girls-1": {
-      "id": "girls-1",
-      "index": 15,
-      "type": "懇親会",
-      "name": "第1回 WBA若手の会　女子会＠新宿",
-      "date": "2015-12-09T15:00:00.000Z",
-      "image": "girls-1.jpg",
-      "link": "girls-1/"
-    },
-    "new-year-party-2016": {
-      "id": "new-year-party-2016",
-      "index": 16,
-      "type": "懇親会",
-      "name": "2016年 WBA若手の会 新年会",
-      "date": "2016-01-08T15:00:00.000Z",
-      "image": "new-year-party-2016.jpg",
-      "link": "new-year-party-2016/"
-    },
     "12": {
       "id": "12",
       "index": 17,
@@ -153,15 +108,6 @@
       "image": "12.jpg",
       "link": "12/"
     },
-    "girls-2": {
-      "id": "girls-2",
-      "index": 18,
-      "type": "懇親会",
-      "name": "第2回 WBA若手の会　女子会＠下北沢",
-      "date": "2016-02-10T15:00:00.000Z",
-      "image": "girls-2.jpg",
-      "link": "girls-2/"
-    },
     "13": {
       "id": "13",
       "index": 19,
@@ -170,33 +116,6 @@
       "date": "2016-03-07T15:00:00.000Z",
       "image": "13.jpg",
       "link": "13/"
-    },
-    "spring-meetup-2016": {
-      "id": "spring-meetup-2016",
-      "index": 20,
-      "type": "懇親会",
-      "name": "2016年 春の交流会",
-      "date": "2016-04-22T15:00:00.000Z",
-      "image": "spring-meetup-2016.jpg",
-      "link": "spring-meetup-2016/"
-    },
-    "data-1": {
-      "id": "data-1",
-      "index": 21,
-      "type": "ハッカソン",
-      "name": "第1回 データ解析くらぶ",
-      "date": "2016-04-15T15:00:00.000Z",
-      "image": "data-1.jpg",
-      "link": "data-1/"
-    },
-    "data-2": {
-      "id": "data-2",
-      "index": 22,
-      "type": "ハッカソン",
-      "name": "第2回 データ解析くらぶ",
-      "date": "2016-05-20T15:00:00.000Z",
-      "image": "data-2.jpg",
-      "link": "data-2/"
     },
     "14": {
       "id": "14",
@@ -252,15 +171,6 @@
       "image": "19.jpg",
       "link": "19/"
     },
-    "new-year-party-2017": {
-      "id": "new-year-party-2017",
-      "index": 29,
-      "type": "懇親会",
-      "name": "2017年 WBA若手の会 新年会",
-      "date": "2017-01-27T15:00:00.000Z",
-      "image": "new-year-party-2017.jpg",
-      "link": "new-year-party-2017/"
-    },
     "20": {
       "id": "20",
       "index": 30,
@@ -297,15 +207,6 @@
       "image": "23.jpg",
       "link": "23/"
     },
-    "meetup-2017": {
-      "id": "meetup-2017",
-      "index": 34,
-      "type": "勉強会",
-      "name": "人工知能 + 認知科学 + 神経科学 異分野交流会",
-      "date": "2017-05-19T15:00:00.000Z",
-      "image": "meetup-2017.jpg",
-      "link": "meetup-2017/"
-    },
     "24": {
       "id": "24",
       "index": 35,
@@ -319,7 +220,7 @@
       "id": "25",
       "index": 36,
       "type": "カジュアルトーク",
-      "name": " 第25回 カジュアルトーク 明日機械学習に役立つかもしれない数学",
+      "name": "第25回 カジュアルトーク 明日機械学習に役立つかもしれない数学",
       "date": "2017-05-30T15:00:00.000Z",
       "image": "25.jpg",
       "link": "25/"
@@ -342,15 +243,6 @@
       "image": "27.jpg",
       "link": "27/"
     },
-    "kyushu-opening": {
-      "id": "kyushu-opening",
-      "index": 39,
-      "type": "勉強会",
-      "name": "【九州】全脳アーキテクチャ若手の会九州支部startイベント",
-      "date": "2017-06-24T15:00:00.000Z",
-      "image": "kyushu-opening.jpg",
-      "link": "kyushu-opening/"
-    },
     "28": {
       "id": "28",
       "index": 40,
@@ -359,6 +251,204 @@
       "date": "2017-07-19T15:00:00.000Z",
       "image": "28.jpg",
       "link": "28/"
+    },
+    "29": {
+      "id": "29",
+      "index": 45,
+      "type": "勉強会",
+      "name": "第29回 全脳アーキテクチャ若手の会 勉強会 「哲学的人工知能批判と第3次AIブーム」",
+      "date": "2017-09-03T15:00:00.000Z",
+      "image": "29.jpg",
+      "link": "29/"
+    },
+    "30": {
+      "id": "30",
+      "index": 46,
+      "type": "カジュアルトーク",
+      "name": "第30回 全脳アーキテクチャ若手の会 カジュアルトーク　「人々を幸せにするAI技術～」",
+      "date": "2017-09-04T15:00:00.000Z",
+      "image": "30.jpg",
+      "link": "30/"
+    },
+    "31": {
+      "id": "31",
+      "index": 48,
+      "type": "カジュアルトーク",
+      "name": "第31回 全脳アーキテクチャ若手の会×全会連  カジュアルトーク[「AIは会計士から仕事を奪う？」",
+      "date": "2017-09-29T15:00:00.000Z",
+      "image": "31.jpg",
+      "link": "31/"
+    },
+    "32": {
+      "id": "32",
+      "index": 49,
+      "type": "カジュアルトーク",
+      "name": "第32回 全脳アーキテクチャ若手の会  あっさりカジュアルトークx ビズリーチ",
+      "date": "2017-10-01T15:00:00.000Z",
+      "image": "32.jpg",
+      "link": "32/"
+    },
+    "33": {
+      "id": "33",
+      "index": 50,
+      "type": "勉強会",
+      "name": "第33回 全脳アーキテクチャ若手の会 勉強会「心理学は人工知能に心を提供できるか」",
+      "date": "2017-10-22T15:00:00.000Z",
+      "image": "33.jpg",
+      "link": "33/"
+    },
+    "34": {
+      "id": "34",
+      "index": 55,
+      "type": "勉強会",
+      "name": "第34回 WBA若手の会勉強会「実世界応用のための深層学習」with エクサウィザーズ",
+      "date": "2018-04-10T15:00:00.000Z",
+      "image": "34.jpg",
+      "link": "34/"
+    },
+    "35": {
+      "id": "35",
+      "index": 57,
+      "type": "勉強会",
+      "name": "全脳アーキテクチャ若手の会　自然言語処理の最先端",
+      "date": "2018-06-08T15:00:00.000Z",
+      "image": "35.jpg",
+      "link": "35/"
+    },
+    "36": {
+      "id": "36",
+      "index": 58,
+      "type": "勉強会",
+      "name": "全脳アーキテクチャ若手の会 第36回　カジュアルトーク",
+      "date": "2018-06-26T15:00:00.000Z",
+      "image": "36.jpg",
+      "link": "36/"
+    },
+    "37": {
+      "id": "37",
+      "index": 62,
+      "type": "カジュアルトーク",
+      "name": "全脳アーキテクチャ若手の会　第37回　カジュアルトーク",
+      "date": "2018-09-07T15:00:00.000Z",
+      "image": "37.jpg",
+      "link": "37/"
+    },
+    "38": {
+      "id": "38",
+      "index": 63,
+      "type": "カジュアルトーク",
+      "name": "全脳アーキテクチャ若手の会 第38回 カジュアルトーク",
+      "date": "2018-11-06T15:00:00.000Z",
+      "image": "38.jpg",
+      "link": "38/"
+    },
+    "hackathon-1-ideathon": {
+      "id": "hackathon-1-ideathon",
+      "index": 9,
+      "type": "ハッカソン",
+      "name": "第1回WBAIハッカソン アイデアソン",
+      "date": "2015-09-18T15:00:00.000Z",
+      "image": "hackathon-1-ideathon.jpg",
+      "link": "hackathon-1-ideathon/"
+    },
+    "hackathon-1": {
+      "id": "hackathon-1",
+      "index": 10,
+      "type": "ハッカソン",
+      "name": "第1回WBAIハッカソン",
+      "date": "2015-09-18T15:00:00.000Z",
+      "image": "hackathon-1.jpg",
+      "link": "hackathon-1/"
+    },
+    "hackathon-1-report": {
+      "id": "hackathon-1-report",
+      "index": 14,
+      "type": "ハッカソン",
+      "name": "第1回WBAIハッカソン活動報告",
+      "date": "2015-12-09T15:00:00.000Z",
+      "image": "hackathon-1-report.jpg",
+      "link": "hackathon-1-report/"
+    },
+    "girls-1": {
+      "id": "girls-1",
+      "index": 15,
+      "type": "懇親会",
+      "name": "第1回 WBA若手の会　女子会＠新宿",
+      "date": "2015-12-09T15:00:00.000Z",
+      "image": "girls-1.jpg",
+      "link": "girls-1/"
+    },
+    "new-year-party-2016": {
+      "id": "new-year-party-2016",
+      "index": 16,
+      "type": "懇親会",
+      "name": "2016年 WBA若手の会 新年会",
+      "date": "2016-01-08T15:00:00.000Z",
+      "image": "new-year-party-2016.jpg",
+      "link": "new-year-party-2016/"
+    },
+    "girls-2": {
+      "id": "girls-2",
+      "index": 18,
+      "type": "懇親会",
+      "name": "第2回 WBA若手の会　女子会＠下北沢",
+      "date": "2016-02-10T15:00:00.000Z",
+      "image": "girls-2.jpg",
+      "link": "girls-2/"
+    },
+    "spring-meetup-2016": {
+      "id": "spring-meetup-2016",
+      "index": 20,
+      "type": "懇親会",
+      "name": "2016年 春の交流会",
+      "date": "2016-04-22T15:00:00.000Z",
+      "image": "spring-meetup-2016.jpg",
+      "link": "spring-meetup-2016/"
+    },
+    "data-1": {
+      "id": "data-1",
+      "index": 21,
+      "type": "ハッカソン",
+      "name": "第1回 データ解析くらぶ",
+      "date": "2016-04-15T15:00:00.000Z",
+      "image": "data-1.jpg",
+      "link": "data-1/"
+    },
+    "data-2": {
+      "id": "data-2",
+      "index": 22,
+      "type": "ハッカソン",
+      "name": "第2回 データ解析くらぶ",
+      "date": "2016-05-20T15:00:00.000Z",
+      "image": "data-2.jpg",
+      "link": "data-2/"
+    },
+    "new-year-party-2017": {
+      "id": "new-year-party-2017",
+      "index": 29,
+      "type": "懇親会",
+      "name": "2017年 WBA若手の会 新年会",
+      "date": "2017-01-27T15:00:00.000Z",
+      "image": "new-year-party-2017.jpg",
+      "link": "new-year-party-2017/"
+    },
+    "meetup-2017": {
+      "id": "meetup-2017",
+      "index": 34,
+      "type": "勉強会",
+      "name": "人工知能 + 認知科学 + 神経科学 異分野交流会",
+      "date": "2017-05-19T15:00:00.000Z",
+      "image": "meetup-2017.jpg",
+      "link": "meetup-2017/"
+    },
+    "kyushu-opening": {
+      "id": "kyushu-opening",
+      "index": 39,
+      "type": "勉強会",
+      "name": "【九州】全脳アーキテクチャ若手の会九州支部startイベント",
+      "date": "2017-06-24T15:00:00.000Z",
+      "image": "kyushu-opening.jpg",
+      "link": "kyushu-opening/"
     },
     "tobitate-kanto": {
       "id": "tobitate-kanto",
@@ -396,24 +486,6 @@
       "image": "todai-hait-meetup.jpg",
       "link": "todai-hait-meetup/"
     },
-    "29": {
-      "id": "29",
-      "index": 45,
-      "type": "勉強会",
-      "name": " 第29回 全脳アーキテクチャ若手の会 勉強会 「哲学的人工知能批判と第3次AIブーム」",
-      "date": "2017-09-03T15:00:00.000Z",
-      "image": "29.jpg",
-      "link": "29/"
-    },
-    "30": {
-      "id": "30",
-      "index": 46,
-      "type": "カジュアルトーク",
-      "name": "第30回 全脳アーキテクチャ若手の会 カジュアルトーク　「人々を幸せにするAI技術～」",
-      "date": "2017-09-04T15:00:00.000Z",
-      "image": "30.jpg",
-      "link": "30/"
-    },
     "kyushu-1": {
       "id": "kyushu-1",
       "index": 47,
@@ -423,38 +495,11 @@
       "image": "kyushu-1.jpg",
       "link": "kyushu-1/"
     },
-    "31": {
-      "id": "31",
-      "index": 48,
-      "type": "カジュアルトーク",
-      "name": "  第31回 全脳アーキテクチャ若手の会×全会連  カジュアルトーク[「AIは会計士から仕事を奪う？」",
-      "date": "2017-09-29T15:00:00.000Z",
-      "image": "31.jpg",
-      "link": "31/"
-    },
-    "32": {
-      "id": "32",
-      "index": 49,
-      "type": "カジュアルトーク",
-      "name": " 第32回 全脳アーキテクチャ若手の会  あっさりカジュアルトークx ビズリーチ",
-      "date": "2017-10-01T15:00:00.000Z",
-      "image": "32.jpg",
-      "link": "32/"
-    },
-    "33": {
-      "id": "33",
-      "index": 50,
-      "type": "勉強会",
-      "name": " 第33回 全脳アーキテクチャ若手の会 勉強会「心理学は人工知能に心を提供できるか」",
-      "date": "2017-10-22T15:00:00.000Z",
-      "image": "33.jpg",
-      "link": "33/"
-    },
     "kansai-ibunya-meetup": {
       "id": "kansai-ibunya-meetup",
       "index": 51,
       "type": "懇親会",
-      "name": " 全脳アーキテクチャ若手の会 関西異分野交流会",
+      "name": "全脳アーキテクチャ若手の会 関西異分野交流会",
       "date": "2017-10-27T15:00:00.000Z",
       "image": "kansai-ibunya-meetup.jpg",
       "link": "kansai-ibunya-meetup/"
@@ -486,15 +531,6 @@
       "image": "fb2000-meetup.jpg",
       "link": "fb2000-meetup/"
     },
-    "34": {
-      "id": "34",
-      "index": 55,
-      "type": "勉強会",
-      "name": "第34回 WBA若手の会勉強会「実世界応用のための深層学習」with エクサウィザーズ",
-      "date": "2018-04-10T15:00:00.000Z",
-      "image": "34.jpg",
-      "link": "34/"
-    },
     "spring-meetup-2018": {
       "id": "spring-meetup-2018",
       "index": 56,
@@ -503,24 +539,6 @@
       "date": "2018-05-11T15:00:00.000Z",
       "image": "spring-meetup-2018.jpg",
       "link": "spring-meetup-2018/"
-    },
-    "35": {
-      "id": "35",
-      "index": 57,
-      "type": "勉強会",
-      "name": "全脳アーキテクチャ若手の会　自然言語処理の最先端",
-      "date": "2018-06-08T15:00:00.000Z",
-      "image": "35.jpg",
-      "link": "35/"
-    },
-    "36": {
-      "id": "36",
-      "index": 58,
-      "type": "勉強会",
-      "name": "全脳アーキテクチャ若手の会 第36回　カジュアルトーク",
-      "date": "2018-06-26T15:00:00.000Z",
-      "image": "36.jpg",
-      "link": "36/"
     },
     "startup-ideathon-osaka": {
       "id": "startup-ideathon-osaka",
@@ -549,29 +567,11 @@
       "image": "tohoku-lt2.jpg",
       "link": "tohoku-lt2/"
     },
-    "37": {
-      "id": "37",
-      "index": 62,
-      "type": "カジュアルトーク",
-      "name": "全脳アーキテクチャ若手の会　第37回　カジュアルトーク",
-      "date": "2018-09-07T15:00:00.000Z",
-      "image": "37.jpg",
-      "link": "37/"
-    },
-    "38": {
-      "id": "38",
-      "index": 63,
-      "type": "カジュアルトーク",
-      "name": "全脳アーキテクチャ若手の会 第38回 カジュアルトーク",
-      "date": "2018-11-06T15:00:00.000Z",
-      "image": "38.jpg",
-      "link": "38/"
-    },
     "beijing": {
       "id": "beijing",
       "index": 64,
       "type": "勉強会",
-      "name": "全脳アーキテクチャ若手の会×北京大学 交流会 ",
+      "name": "全脳アーキテクチャ若手の会×北京大学 交流会",
       "date": "2018-11-11T15:00:00.000Z",
       "image": "beijing.jpg",
       "link": "beijing/"
@@ -589,7 +589,7 @@
       "id": "ai-nlp-tohoku",
       "index": 66,
       "type": "勉強会",
-      "name": "AIとコトバ ~自然言語処理のこれまでとこれから~ ",
+      "name": "AIとコトバ ~自然言語処理のこれまでとこれから~",
       "date": "2020-03-02T15:00:00.000Z",
       "image": "",
       "link": "ai-nlp-tohoku/"
@@ -602,6 +602,15 @@
       "date": "2020/06/07T15:00:00.000Z",
       "image": "46-casual-talk.png",
       "link": "46-casual-talk/"
+    },
+    "ai-creation-future": {
+      "id": "ai-creation-future",
+      "index": 68,
+      "type": "勉強会",
+      "name": "AIと創作の未来を考える",
+      "date": "2026-07-25T15:00:00.000Z",
+      "image": "ai-creation-future.jpg",
+      "link": "ai-creation-future/"
     }
   }
 }
